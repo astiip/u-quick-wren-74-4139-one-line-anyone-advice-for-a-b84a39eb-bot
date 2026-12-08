@@ -3,7 +3,8 @@
 Writes a single sentence of practical advice for someone starting
 over to /output/entry.txt. The line names three small, finishable
 actions, then frames a fresh start as those small finished things
-repeated.
+repeated. The line is written exactly as chosen, with no trailing
+newline, so the file holds one sentence and nothing else.
 """
 
 import os
